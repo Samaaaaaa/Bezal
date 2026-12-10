@@ -474,3 +474,8 @@ textarea{
   .navbar-brand img { max-width: 120px; height: auto; }
   .navbar .container { flex-wrap: wrap; row-gap: .5rem; }
 }
+
+@media (max-width: 991px) {
+  ul.heads { flex-wrap: wrap; justify-content: center; max-width: 100%; }
+  body { overflow-x: hidden; }
+}
