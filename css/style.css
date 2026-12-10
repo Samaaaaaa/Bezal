@@ -468,3 +468,9 @@ textarea{
   .borderr li { width: auto !important; margin: 0.25rem 0.5rem; }
   .borderr li a { font-size: 0.9rem; }
 }
+
+/* phone fixes: keep the logo from forcing the page wider than the screen */
+@media (max-width: 991px) {
+  .navbar-brand img { max-width: 120px; height: auto; }
+  .navbar .container { flex-wrap: wrap; row-gap: .5rem; }
+}
