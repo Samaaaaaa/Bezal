@@ -462,3 +462,9 @@ textarea{
   .navbar-collapse { max-width: 100%; }
   img, iframe { max-width: 100%; }
 }
+
+@media (max-width: 991px) {
+  .borderr { display: flex; flex-wrap: wrap; justify-content: center; }
+  .borderr li { width: auto !important; margin: 0.25rem 0.5rem; }
+  .borderr li a { font-size: 0.9rem; }
+}
